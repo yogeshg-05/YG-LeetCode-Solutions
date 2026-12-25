@@ -139,6 +139,7 @@ Documenting my problem-solving journey through LeetCode, with solutions organize
 | [0029-divide-two-integers](https://github.com/yogeshg-05/YG-LeetCode-Solutions/tree/master/0029-divide-two-integers) |
 | [0319-bulb-switcher](https://github.com/yogeshg-05/YG-LeetCode-Solutions/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/yogeshg-05/YG-LeetCode-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0672-bulb-switcher-ii](https://github.com/yogeshg-05/YG-LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/yogeshg-05/YG-LeetCode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/yogeshg-05/YG-LeetCode-Solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/yogeshg-05/YG-LeetCode-Solutions/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
@@ -311,6 +312,7 @@ Documenting my problem-solving journey through LeetCode, with solutions organize
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/yogeshg-05/YG-LeetCode-Solutions/tree/master/0029-divide-two-integers) |
+| [0672-bulb-switcher-ii](https://github.com/yogeshg-05/YG-LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/yogeshg-05/YG-LeetCode-Solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/yogeshg-05/YG-LeetCode-Solutions/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/yogeshg-05/YG-LeetCode-Solutions/tree/master/3644-maximum-k-to-sort-a-permutation) |
@@ -320,6 +322,7 @@ Documenting my problem-solving journey through LeetCode, with solutions organize
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/yogeshg-05/YG-LeetCode-Solutions/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/yogeshg-05/YG-LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [1096-brace-expansion-ii](https://github.com/yogeshg-05/YG-LeetCode-Solutions/tree/master/1096-brace-expansion-ii) |
 | [1254-number-of-closed-islands](https://github.com/yogeshg-05/YG-LeetCode-Solutions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/yogeshg-05/YG-LeetCode-Solutions/tree/master/1267-count-servers-that-communicate) |
@@ -358,6 +361,7 @@ Documenting my problem-solving journey through LeetCode, with solutions organize
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/yogeshg-05/YG-LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [1254-number-of-closed-islands](https://github.com/yogeshg-05/YG-LeetCode-Solutions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/yogeshg-05/YG-LeetCode-Solutions/tree/master/1267-count-servers-that-communicate) |
 | [1992-find-all-groups-of-farmland](https://github.com/yogeshg-05/YG-LeetCode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
