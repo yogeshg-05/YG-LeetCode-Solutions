@@ -128,6 +128,7 @@ Documenting my problem-solving journey through LeetCode, with solutions organize
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/yogeshg-05/YG-LeetCode-Solutions/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/yogeshg-05/YG-LeetCode-Solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/yogeshg-05/YG-LeetCode-Solutions/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3894-traffic-signal-color](https://github.com/yogeshg-05/YG-LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/yogeshg-05/YG-LeetCode-Solutions/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/yogeshg-05/YG-LeetCode-Solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Trie
@@ -158,6 +159,7 @@ Documenting my problem-solving journey through LeetCode, with solutions organize
 | [3871-count-commas-in-range-ii](https://github.com/yogeshg-05/YG-LeetCode-Solutions/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/yogeshg-05/YG-LeetCode-Solutions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/yogeshg-05/YG-LeetCode-Solutions/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3894-traffic-signal-color](https://github.com/yogeshg-05/YG-LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
 |  |
 | ------- |
@@ -444,6 +446,7 @@ Documenting my problem-solving journey through LeetCode, with solutions organize
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/yogeshg-05/YG-LeetCode-Solutions/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [3360-stone-removal-game](https://github.com/yogeshg-05/YG-LeetCode-Solutions/tree/master/3360-stone-removal-game) |
 | [3842-toggle-light-bulbs](https://github.com/yogeshg-05/YG-LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/yogeshg-05/YG-LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Ordered Set
 |  |
 | ------- |
