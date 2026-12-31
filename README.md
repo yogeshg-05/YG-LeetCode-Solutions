@@ -442,6 +442,7 @@ Documenting my problem-solving journey through LeetCode, with solutions organize
 ## Graph Theory
 |  |
 | ------- |
+| [1791-find-center-of-star-graph](https://github.com/yogeshg-05/YG-LeetCode-Solutions/tree/master/1791-find-center-of-star-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/yogeshg-05/YG-LeetCode-Solutions/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/yogeshg-05/YG-LeetCode-Solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/yogeshg-05/YG-LeetCode-Solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
